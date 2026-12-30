@@ -101,11 +101,26 @@
 
 # 10. convert seconds to hours
  
-sec = int(input("Enter Seconds ="))
+# sec = int(input("Enter Seconds ="))
 
-Hours = sec/3600
+# Hours = sec/3600
 
-print (f"Total Hours = {Hours}")
+# print (f"Total Hours = {Hours}")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
