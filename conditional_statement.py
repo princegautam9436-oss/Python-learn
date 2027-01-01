@@ -152,3 +152,77 @@
 # if percentage < 60:
 #     if Entrance_marks <50:
 #         print ("You are not Eligible")
+
+
+# 9. Write a Python program for ATM Withdrawal Validation.
+
+# ATM = input("Insert your ATM Card:")
+# password = (1234)
+# pin = int(input("Enter your PIN:"))
+# total_amount = 10000
+# transaction_amount = int(input("Enter Withdraw Amount:"))
+# if pin == password:
+#     if total_amount >= transaction_amount:
+#         balance_amount = total_amount-transaction_amount
+#     print(f"Your Total Amount is {total_amount}")
+#     print(f"Your Transaction Amount is {transaction_amount}")
+#     print(f"Your Balance is {balance_amount}")
+#     print("Transaction Successfull")
+
+
+# # 10. Write a Python to find out minimum from 3 numbers using nested if.
+
+# a = int(input("Enter Number 1 :"))
+# b = int(input("Enter Number 2 :"))
+# c = int(input("Enter Number 3 :"))
+# if a > b:
+#     if a > c:
+#         print(f"Max is {a}")
+#     else:
+#         print (f"Max is {c}")
+# else:
+#     if b > c:
+#         print(f"Max is {b}")
+#     else:
+#         print(f"Max is {c}")
+
+
+
+# 11. Write a Python program to calculate a person's 
+# using their weight (in kilograms) and height (in centimeter). 
+# Based on the calculated BMI value, display the person's 
+# weight category according to the following ranges:
+# <18.5 →Underweight
+# 18.5 ≤ BMI < 25 → Normal Weight
+# 25 ≤ BMI < 30 → Overweight
+# 30 ≤ BMI < 35 → Obese (Class I)
+# 35 ≤ BMI < 40 → Obese (Class II)
+# BMI ≥ 40 → Extreme Obesity (Class III)
+# BMI=Weight (kg)​ / Height (m) ^ 2
+
+# Weight = float(input("Enter Weight(in kg) :"))
+# height = float(input("Enter Height(in cm) :"))
+# height_m = (height/100)**2
+# BMI = Weight/height_m
+# print (BMI)
+# if BMI < 18.5:
+#     print("Underweight")
+# elif BMI < 25:
+#     print("NormalWeight")
+# elif BMI < 30:
+#     print("OverWeight")
+# elif BMI < 35:
+#     print("Obese (Class I)")
+# elif BMI < 40:
+#     print("Obese (Class II)")
+# else:
+#     print("Obese (Class III)")
+
+
+
+
+
+
+
+
+     
