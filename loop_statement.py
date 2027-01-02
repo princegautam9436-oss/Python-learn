@@ -31,11 +31,22 @@
 
 
 # # 6. Print multiplication table of a given number.
-n = int(input("Enter Number:"))
-for i in range(1,11,1):
-    print(f"{n} X {i} = {n*i}")
+# n = int(input("Enter Number:"))
+# for i in range(1,11,1):
+#     print(f"{n} X {i} = {n*i}")
 
 
 
+# 7. Print multiplication tables from 1 to 10.
+
+# for n in range(1,11,1):
+#     for i in range(1,11,1):
+#         print(f"{n}X{i}={n*i}")
+
+# 8. Find the sum of all odd numbers from 1 to N.
+
+# num = int(input("Enter number :"))
+# if num % 2 !=0:
+#     print (f"sum of odd numbers between 1 to {num} is {num**2} ")
 
 
